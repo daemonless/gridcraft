@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T01:51:25Z",
+  "generated": "2026-12-15T17:26:30Z",
   "image": "gridcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.20.0",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:50:20Z",
+      "generated": "2026-12-15T17:25:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
