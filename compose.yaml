@@ -3,7 +3,7 @@ name: gridcraft
 x-daemonless:
   title: "GridCraft"
   icon: ":material-table:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Open-source, clean-room spreadsheet in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/gridcraft"
   web_url: "https://getartcraft.com/apps/gridcraft"
